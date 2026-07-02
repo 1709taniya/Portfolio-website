@@ -1,6 +1,6 @@
 import React from "react";
 import Navbar from "./components/Navbar";
-import Page1content from "./components/page1content";
+import Page1content from "./components/Page1content";
 import Page2content from "./Section2.jsx/Page2content";
 import { LuGraduationCap } from "react-icons/lu";
 import { FaCode } from "react-icons/fa6";
