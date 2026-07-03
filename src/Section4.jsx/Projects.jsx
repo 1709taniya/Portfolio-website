@@ -15,16 +15,10 @@ const Projects = (props) => {
         <p className="text-gray-400 mb-6">{props.para}</p>
       </div>
       {props.isPortfolio ? (
-        <div className="h-12 w-full text-md py-1  border-t-1 flex items-center justify-evenly border-gray-500 mt-3 absolute bottom-0">
-          <h3 className="text-xl font-serif w-1/4 flex items-center justify-left pl-5">
-            {props.tech[0]}
-          </h3>
-          <h3 className="text-xl font-serif  w-1/4 flex items-center justify-center">
-            {props.tech[1]}
-          </h3>
-          <h3 className="text-xl  w-1/4 flex font-serif  items-center justify-center">
-            {props.tech[2]}
-          </h3>
+        <div className="h-12 w-full text-md py-1  border-t-1 flex items-center justify-around border-gray-500 mt-3 absolute bottom-0">
+          <h3 className="text-xl font-serif">{props.tech[0]}</h3>
+          <h3 className="text-xl font-serif">{props.tech[1]}</h3>
+          <h3 className="text-xl font-serif ">{props.tech[2]}</h3>
         </div>
       ) : (
         <div className="h-auto w-full text-md py-1 px-1 flex items-center justify-between border-t-1 border-gray-500 mt-3 absolute bottom-0">

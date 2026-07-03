@@ -52,7 +52,7 @@ const Page3content = (props) => {
             Technologies & Tools
           </h2>
         </div>
-        <div className="h-60  flex gap-4 flex-wrap w-auto px-0 py-3 items-center shrink-0  justify-center shadow-2xl overflow-y-auto">
+        <div className="h-auto  flex gap-4 flex-wrap w-auto px-0 py-3 items-center shrink-0  justify-center shadow-2xl overflow-y-auto">
           {tools.map(function (elem, idx) {
             return (
               <Skills

@@ -37,7 +37,7 @@ const Page4content = (props) => {
         <div className="h-auto w-full text-white font-bold font-serif text-2xl flex items-center justify-center">
           <h3 className="h-15">Projects</h3>
         </div>
-        <div className="h-110 w-auto flex items-center gap-4 overflow-x-auto scroll-smooth scrollbar-none flex-nowrap justify-around px-2 ">
+        <div className="h-auto w-auto flex flex-col sm:flex-row items-center gap-4 overflow-x-auto scroll-smooth scrollbar-none flex-nowrap justify-around px-2 ">
           {projects.map(function (elem, idx) {
             return (
               <Projects
